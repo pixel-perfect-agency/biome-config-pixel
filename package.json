@@ -22,7 +22,7 @@
         "biome.jsonc"
     ],
     "devDependencies": {
-        "@biomejs/biome": "^2.6.4"
+        "@biomejs/biome": "^2.6.10"
     },
     "scripts": {
         "lint": "biome check",
@@ -36,7 +36,7 @@
         "nextjs",
         "tailwindcss"
     ],
-    "packageManager": "pnpm@12.23.0",
+    "packageManager": "pnpm@12.26.0",
     "publishConfig": {
         "access": "public",
         "registry": "https://registry.npmjs.org/"
